@@ -1,0 +1,40 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Data files
+studentsData.txt
+attendance.txt
+grades.txt
+teachers.txt
+fees.txt
+studentsData_backup_*.txt
+
+# CSV exports
+*.csv
+
+# IDE specific files
+.vscode/
+.vs/
+*.code-workspace
+
+# Windows specific
+Thumbs.db
+desktop.ini
+
+# Backup files
+*_backup.c
+*.bak
+*.tmp
+
+# Log files
+*.log
+
+# Test files
+test_*.c
+test_*.exe
